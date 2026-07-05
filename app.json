@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Mt Pickle Park",
+    "slug": "mt-pickle",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "pickleballapp",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "icon": "./assets/mt_pickle_logo.jpg",
+    "android": {
+      "package": "com.mtpicklepark.pickleballapp",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/mt_pickle_logo.jpg",
+        "backgroundColor": "#0B301F"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.mtpicklepark.pickleballapp"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "dd386ec9-3baa-4bd6-9d92-7a9022b40d9b"
+      }
+    },
+    "plugins": [
+      "expo-asset"
+    ],
+    "owner": "daven02s-organization"
+  }
+}
